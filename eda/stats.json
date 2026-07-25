@@ -1,0 +1,176 @@
+{
+  "pipeline": {
+    "counseling": {
+      "raw": 3512,
+      "kept": 2010,
+      "dropped": {
+        "too_short": 17,
+        "too_long": 11
+      },
+      "exact_duplicates_removed": 1474
+    },
+    "esconv": {
+      "train": 910,
+      "val": 195,
+      "test": 195
+    },
+    "empathetic": {
+      "train": 8000,
+      "val": 400,
+      "test": 400,
+      "note": "train capped at 8000 conversations (random sample, seed 42)"
+    },
+    "safety": {
+      "train_with_oversampling": 33,
+      "held_out_eval": 3
+    }
+  },
+  "splits": {
+    "train": {
+      "n": 10752,
+      "by_source": {
+        "empathetic": 8000,
+        "esconv": 910,
+        "counseling": 1809,
+        "safety": 33
+      },
+      "avg_words": 220.4,
+      "max_words": 1995,
+      "est_tokens_total": 3198853,
+      "avg_turns": 5.4
+    },
+    "val": {
+      "n": 695,
+      "by_source": {
+        "counseling": 100,
+        "esconv": 195,
+        "empathetic": 400
+      },
+      "avg_words": 302.8,
+      "max_words": 1946,
+      "est_tokens_total": 284058,
+      "avg_turns": 9.0
+    },
+    "test": {
+      "n": 696,
+      "by_source": {
+        "counseling": 101,
+        "esconv": 195,
+        "empathetic": 400
+      },
+      "avg_words": 302.8,
+      "max_words": 1326,
+      "est_tokens_total": 284482,
+      "avg_turns": 9.4
+    }
+  },
+  "esconv_emotions": {
+    "anxiety": 251,
+    "depression": 234,
+    "sadness": 220,
+    "anger": 74,
+    "fear": 70,
+    "disgust": 29,
+    "shame": 23,
+    "nervousness": 6,
+    "guilt": 1,
+    "jealousy": 1,
+    "pain": 1
+  },
+  "esconv_problems": {
+    "ongoing depression": 255,
+    "job crisis": 199,
+    "breakup with partner": 168,
+    "problems with friends": 118,
+    "academic pressure": 105,
+    "Sleep Problems": 19,
+    "conflict with parents": 9,
+    "Issues with Children": 9,
+    "Appearance Anxiety": 8,
+    "Alcohol Abuse": 7,
+    "Procrastination": 7,
+    "Issues with Parents": 4,
+    "School Bullying": 2
+  },
+  "esconv_strategies": {
+    "Question": 2622,
+    "Others": 2354,
+    "Affirmation and Reassurance": 1988,
+    "Providing Suggestions": 1987,
+    "Self-disclosure": 1185,
+    "Reflection of feelings": 990,
+    "Information": 835,
+    "Restatement or Paraphrasing": 798
+  },
+  "ed_emotions": {
+    "surprised": 396,
+    "excited": 326,
+    "angry": 287,
+    "terrified": 278,
+    "grateful": 272,
+    "afraid": 271,
+    "impressed": 267,
+    "guilty": 264,
+    "annoyed": 263,
+    "anxious": 263,
+    "sad": 262,
+    "proud": 261,
+    "disgusted": 260,
+    "hopeful": 260,
+    "jealous": 257,
+    "confident": 257,
+    "disappointed": 250,
+    "anticipating": 247,
+    "joyful": 245,
+    "furious": 243,
+    "prepared": 239,
+    "lonely": 234,
+    "embarrassed": 233,
+    "trusting": 231,
+    "devastated": 222,
+    "nostalgic": 221,
+    "caring": 218,
+    "sentimental": 215,
+    "content": 213,
+    "ashamed": 203,
+    "apprehensive": 192,
+    "faithful": 150
+  },
+  "goemotions": {
+    "splits": {
+      "train": 43410,
+      "validation": 5426,
+      "test": 5427
+    },
+    "train_label_counts": {
+      "neutral": 14219,
+      "admiration": 4130,
+      "approval": 2939,
+      "gratitude": 2662,
+      "annoyance": 2470,
+      "amusement": 2328,
+      "curiosity": 2191,
+      "love": 2086,
+      "disapproval": 2022,
+      "optimism": 1581,
+      "anger": 1567,
+      "joy": 1452,
+      "confusion": 1368,
+      "sadness": 1326,
+      "disappointment": 1269,
+      "realization": 1110,
+      "caring": 1087,
+      "surprise": 1060,
+      "excitement": 853,
+      "disgust": 793,
+      "desire": 641,
+      "fear": 596,
+      "remorse": 545,
+      "embarrassment": 303,
+      "nervousness": 164,
+      "relief": 153,
+      "pride": 111,
+      "grief": 77
+    }
+  }
+}

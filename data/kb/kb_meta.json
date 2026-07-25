@@ -1,0 +1,174 @@
+{
+  "embedder": "all-MiniLM-L6-v2 (384-dim, local, CPU)",
+  "n_sources_fetched": 36,
+  "n_sources_failed": 5,
+  "n_chunks": 326,
+  "sources": [
+    {
+      "name": "NIMH \u2014 Caring for Your Mental Health",
+      "chunks": 9
+    },
+    {
+      "name": "NIMH \u2014 Depression",
+      "chunks": 8
+    },
+    {
+      "name": "NIMH \u2014 Anxiety Disorders",
+      "chunks": 7
+    },
+    {
+      "name": "NIMH \u2014 Generalized Anxiety Disorder",
+      "chunks": 19
+    },
+    {
+      "name": "NIMH \u2014 Panic Disorder",
+      "chunks": 21
+    },
+    {
+      "name": "NIMH \u2014 Social Anxiety Disorder",
+      "chunks": 22
+    },
+    {
+      "name": "NIMH \u2014 Post-Traumatic Stress Disorder",
+      "chunks": 8
+    },
+    {
+      "name": "NIMH \u2014 I'm So Stressed Out",
+      "chunks": 7
+    },
+    {
+      "name": "NIMH \u2014 My Mental Health: Do I Need Help?",
+      "chunks": 3
+    },
+    {
+      "name": "NIMH \u2014 Depression in Women",
+      "chunks": 7
+    },
+    {
+      "name": "NIMH \u2014 Men and Depression",
+      "chunks": 8
+    },
+    {
+      "name": "NIMH \u2014 Teen Depression",
+      "chunks": 4
+    },
+    {
+      "name": "NIMH \u2014 Bipolar Disorder",
+      "chunks": 6
+    },
+    {
+      "name": "NIMH \u2014 Eating Disorders",
+      "chunks": 7
+    },
+    {
+      "name": "NIMH \u2014 Obsessive-Compulsive Disorder",
+      "chunks": 6
+    },
+    {
+      "name": "NIMH \u2014 Seasonal Affective Disorder",
+      "chunks": 22
+    },
+    {
+      "name": "NIMH \u2014 Chronic Illness and Mental Health",
+      "chunks": 8
+    },
+    {
+      "name": "NIMH \u2014 Suicide Prevention",
+      "chunks": 7
+    },
+    {
+      "name": "NIMH \u2014 Warning Signs of Suicide",
+      "chunks": 3
+    },
+    {
+      "name": "NIMH \u2014 Psychotherapies",
+      "chunks": 20
+    },
+    {
+      "name": "VA \u2014 Coping with Traumatic Stress Reactions",
+      "chunks": 13
+    },
+    {
+      "name": "VA \u2014 Relaxation Skills for PTSD",
+      "chunks": 1
+    },
+    {
+      "name": "VA \u2014 Grounding Techniques",
+      "chunks": 1
+    },
+    {
+      "name": "VA \u2014 Sleep Problems and PTSD",
+      "chunks": 12
+    },
+    {
+      "name": "VA \u2014 Anger and Trauma",
+      "chunks": 10
+    },
+    {
+      "name": "VA \u2014 Nightmares and PTSD",
+      "chunks": 1
+    },
+    {
+      "name": "VA \u2014 Very Bad Day Coping Plan",
+      "chunks": 1
+    },
+    {
+      "name": "NIH \u2014 Mindfulness for Your Health",
+      "chunks": 10
+    },
+    {
+      "name": "NIH \u2014 Practicing Gratitude",
+      "chunks": 6
+    },
+    {
+      "name": "NIH \u2014 The Power of Pets",
+      "chunks": 11
+    },
+    {
+      "name": "NIH \u2014 Positive Emotions and Your Health",
+      "chunks": 14
+    },
+    {
+      "name": "NIH \u2014 Sound Health: Music and the Mind",
+      "chunks": 11
+    },
+    {
+      "name": "NIH \u2014 Handling Grief",
+      "chunks": 11
+    },
+    {
+      "name": "MedlinePlus \u2014 How to Improve Mental Health",
+      "chunks": 9
+    },
+    {
+      "name": "MedlinePlus \u2014 Stress",
+      "chunks": 6
+    },
+    {
+      "name": "MedlinePlus \u2014 Healthy Sleep",
+      "chunks": 7
+    }
+  ],
+  "failures": [
+    {
+      "name": "CDC \u2014 Coping with Stress",
+      "error": "403 Client Error: Forbidden for url: https://www.cdc.gov/mental-health/living-with/index.html"
+    },
+    {
+      "name": "CDC \u2014 About Mental Health",
+      "error": "403 Client Error: Forbidden for url: https://www.cdc.gov/mental-health/about/index.html"
+    },
+    {
+      "name": "CDC \u2014 About Sleep",
+      "error": "403 Client Error: Forbidden for url: https://www.cdc.gov/sleep/about/index.html"
+    },
+    {
+      "name": "CDC \u2014 Tips for Better Sleep",
+      "error": "403 Client Error: Forbidden for url: https://www.cdc.gov/sleep/about/tips-for-better-sleep.html"
+    },
+    {
+      "name": "CDC \u2014 Physical Activity Benefits",
+      "error": "403 Client Error: Forbidden for url: https://www.cdc.gov/physical-activity-basics/benefits/index.html"
+    }
+  ]
+}

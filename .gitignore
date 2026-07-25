@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/tokenized_packed/
+models/
+logs/
+app/haven.db
+web/node_modules/
+web/.next/
+web/out/
+data/processed/
+data/raw/
+*.log
