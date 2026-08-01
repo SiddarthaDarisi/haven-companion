@@ -1,7 +1,8 @@
 # Haven — a local AI therapy companion
 
 A private, fully local mental-wellness companion built as an end-to-end
-machine-learning project: a QLoRA fine-tune of **Llama 3.1 8B Instruct** on
+machine-learning project: QLoRA fine-tunes of **Llama** (3.2 3B shipped in the
+app, with a 3.1 8B fine-tune alongside as the quality ceiling) on
 real emotional-support conversations, a **DistilRoBERTa emotion classifier**
 (28 emotions) scoring every message, a rule-guaranteed **crisis-safety layer**,
 and **longitudinal memory** via end-of-session summaries — all running on one
@@ -18,7 +19,7 @@ RTX 3070 laptop GPU (8 GB VRAM).
 | 3. Probe raw schemas | `scripts/probe_datasets.py` | `logs/probe.log` |
 | 4. Baseline (model selection) | `scripts/baseline_emotion.py` | `eval/emotion_baseline_metrics.json` |
 | 5. Train emotion classifier | `scripts/train_emotion.py` | `models/emotion-distilroberta/`, `eval/emotion_metrics.json` |
-| 6. QLoRA fine-tune (8B LLM) | `scripts/train_qlora.py` | `models/qlora-adapter/`, `logs/train_log.jsonl` |
+| 6. QLoRA fine-tune (LLM) | `scripts/train_qlora.py` | `models/qlora-adapter/`, `logs/train_log.jsonl` |
 | 7. Evaluate base vs fine-tuned | `scripts/eval_llm.py` | `eval/llm_eval.json`, `eval/llm_samples.json` |
 | 8. Deploy | `app/server.py` + `web/` | local app on http://localhost:3005 |
 
